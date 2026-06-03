@@ -55,4 +55,4 @@ for i in range(len(som)):
     
 aire=abs(aire)/2
 
-print("L'aire du quadrilatere ABCD est :", round(aire,2))
+print("L'aire du quadrilatere ABCD est :", round(aire,2))# Revise le jour3
